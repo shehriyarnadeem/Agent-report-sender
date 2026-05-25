@@ -1,0 +1,34 @@
+Q2 2025 Performance Report
+===========================
+
+Team: Backend Infrastructure
+Period: April 1 – June 30, 2025
+
+Summary
+-------
+The team delivered 3 major features, resolved 42 bugs, and reduced average API
+response time by 18% compared to Q1.
+
+Key Achievements
+----------------
+- Launched distributed caching layer (Redis Cluster) — cut DB load by 35%
+- Migrated auth service to JWT with refresh token rotation
+- Completed GDPR audit and remediated 7 data-retention issues
+
+Metrics
+-------
+Uptime:           99.97%
+Deployments:      28  (zero rollbacks)
+P95 latency:      142ms  (down from 173ms)
+Open incidents:   2  (both P3, under investigation)
+
+Risks & Blockers
+----------------
+- Legacy payment integration still on deprecated SDK — migration scoped for Q3
+- Two open headcount reqs; team operating at 80% capacity
+
+Next Steps (Q3)
+---------------
+1. Complete payment SDK migration
+2. Implement distributed tracing (OpenTelemetry)
+3. Fill open headcount positions

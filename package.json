@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@langchain/community": "^1.1.28",
+    "@langchain/core": "^1.1.48",
+    "@langchain/tavily": "^1.2.0",
+    "deepagents": "^1.10.2",
+    "duck-duck-scrape": "^2.2.7",
+    "langchain": "^1.4.2",
+    "nodemailer": "^8.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/nodemailer": "^8.0.0",
+    "dotenv-cli": "^11.0.0",
+    "tsx": "^4.22.3"
+  }
+}
